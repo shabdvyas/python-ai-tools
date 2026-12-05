@@ -46,6 +46,6 @@ python-ai-tools/
 
 ## Author
 
-Shabd Vyas — Junior AI Engineer
+Shabd Vyas — AI Engineer
 - Website: https://shabdvyas.in
 - LinkedIn: https://www.linkedin.com/in/shabdvyas
